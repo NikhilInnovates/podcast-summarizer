@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+***
 
-## Getting Started
+# Podcast Summarizer
 
-First, run the development server:
+Welcome to **Podcast Summarizer** — your smart assistant that transforms lengthy podcast episodes into concise, insightful summaries. Say goodbye to long listening hours and get the key takeaways in a snap!
+
+***
+
+## 🚀 Features
+
+- **Upload Podcasts or Audio Files** — Easily upload your favorite podcast episodes for processing.
+- **Accurate Transcriptions** — Powered by cutting-edge speech-to-text APIs for crystal-clear transcriptions.
+- **AI-Powered Summaries** — Quickly generate concise, human-like summaries using advanced language models.
+- **User Authentication & Profiles** — Secure sign-up / login with email confirmation powered by Supabase.
+- **Secure Data Access** — Your data is protected with robust Row-Level Security (RLS) policies.
+- **Cloud-Ready Deployment** — Designed for seamless deployment on Vercel and integration with Supabase backend.
+
+***
+
+## ⚙️ How It Works
+
+1. **Upload your podcast episode audio file.**
+2. **Automatically transcribe the audio to text.**
+3. **Generate an AI-powered summary of the transcription.**
+4. **View, save, or share your summarized content easily.**
+
+***
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Next.js (React framework)
+- **Backend & Database:** Supabase (PostgreSQL + Authentication)
+- **Transcription API:** AssemblyAI
+- **AI Summarization:** OpenAI GPT models & Gemini API
+- **Hosting:** Vercel (planned for deployment)
+
+***
+
+## 💻 Running Locally
+
+To run this project on your machine:
+
+1. Clone the repo:
+
+```bash
+git clone https://github.com/NikhilInnovates/podcast-summarizer.git
+cd podcast-summarizer
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Create a `.env.local` file with the following variables:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your-supabase-url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+
+OPENAI_API_KEY=your-openai-api-key
+ASSEMBLYAI_API_KEY=your-assemblyai-api-key
+GEMINI_API_KEY=your-gemini-api-key
+
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+```
+
+4. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser at [http://localhost:3000](http://localhost:3000) to explore the app.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+***
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Future Deployment
 
-## Learn More
+Currently, development and hosting are planned on **Vercel**, with configurations for production environment variables and Supabase security policies.
 
-To learn more about Next.js, take a look at the following resources:
+***
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🤝 Contributing
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Contributions are welcome! Whether it's fixing bugs, improving UI, or adding features, feel free to submit pull requests or open issues.
 
-## Deploy on Vercel
+***
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📬 Contact
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Created and maintained by **NikhilInnovates**  
+Email: panchalnikhil1710@gmail.com 
+GitHub: [github.com/NikhilInnovates](https://github.com/NikhilInnovates)
+
+***
+
+## 🎉 Acknowledgments
+
+Thanks to the open-source community, Vercel, Supabase, OpenAI, and AssemblyAI for making this project possible!
+
+***
